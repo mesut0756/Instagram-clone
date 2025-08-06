@@ -1,0 +1,39 @@
+.img{
+    display: flex;
+    
+    flex-direction: column;
+    border: 2px black solid;
+    width: 80px;
+    height: 80px;
+    border-radius: 50% ;
+    align-items: center;
+    justify-content: center;
+}
+
+.story-img{
+    display: flex;
+    height: 92px;
+    width: 92px;
+    
+    
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: linear-gradient(45deg, rgb(255, 236, 31), red);
+
+}
+
+.story{
+    margin-left: 10px;
+    margin-top: 30px;
+
+    
+}
+
+.story > h3{
+    font-weight: 200;
+    margin-top: 0;
+    
+    justify-self: center;
+
+}

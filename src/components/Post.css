@@ -1,0 +1,14 @@
+.post{
+    display: flex;
+    flex-direction: column;
+    margin-left: 230px;
+    margin-bottom: 30px
+    
+}
+
+.item{
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+    
+}

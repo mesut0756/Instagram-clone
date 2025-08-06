@@ -1,0 +1,28 @@
+.profile{
+    display: flex;
+    
+}
+
+.suggestions{
+    display: flex;
+    margin-top: 10px;
+    height: 30px;align-items: center;
+}
+
+.suggested{
+    margin-left: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+
+.suggested > h3{
+    margin-top: -10px;
+    font-size: medium;
+    font-weight: 500;
+}
+
+.suggested > p{
+    margin-top: -22px;
+    font-size: small;
+    color: rgb(108, 108, 108);
+}

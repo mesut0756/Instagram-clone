@@ -1,0 +1,26 @@
+.feed{
+    display: flex;
+    margin-left: 250px;
+    
+    
+    
+}
+
+.feed-top{
+    display: flex;
+    
+    
+    
+}
+
+.avatar{
+    display: flex;
+    margin-left: 10px;
+    
+}
+
+.feed-bottom{
+    display: flex;
+    
+}
+
